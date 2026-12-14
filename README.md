@@ -601,7 +601,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/3-statement-financial-forecast/issues/new?template=bug-report.yml) in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, source exports, actual company financial statements, bank or lender data, investor materials, board forecasts, customer pipelines, payroll records, confidential financing terms, credentials, or personal data in public GitHub issues or discussions. For browser-based trials, do not infer data storage, transmission, or retention behavior from the user interface alone—verify the current implementation and use synthetic data only when uncertain.*
