@@ -28,7 +28,7 @@ This repository covers one integrated 3-statement financial forecasting product 
 | **3-Statement Integration & Controls** | Representative summary outputs | Full integrated P&L, Balance Sheet, and Cash Flow Statement (`Three_Statements`) with automated Balance Sheet reconciliation check, `Scenario_Sensitivity`, and `Management_Dashboard` |
 | **Access & Commercial Terms** | Free browser trial; no signup or installation | Paid one-time purchase via Theseus Workshop (includes 30-day, no-questions-asked money-back guarantee) |
 
-- **Explore the representative flow:** [Launch the Browser Demo](https://hyvoid.github.io/-3-statement-financial-forecast/)
+- **Explore the representative flow:** [Launch the Browser Demo](https://hyvoid.github.io/3-statement-financial-forecast/)
 - **Download the complete model:** [Get the Full Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/bsrbzf?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=3-statement-financial-model)
 
 ---
