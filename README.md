@@ -623,7 +623,7 @@ Related FP&A, cash flow, and financial modeling tools that support adjacent plan
 
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast short-to-medium-term liquidity under changing operational and financial assumptions when cash flow visibility is tight.
 - **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
+- **[SaaS-Weekly-Finance-Control](https://github.com/HyVoid/SaaS-Weekly-Finance-Control)** — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Distribute shared supplier invoices and corporate overhead across multiple legal entities and operating assets using configurable allocation methodologies.
 - **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Govern pricing adjustments through configurable guard rails to protect margins and prevent unnecessary revenue volatility.
 
